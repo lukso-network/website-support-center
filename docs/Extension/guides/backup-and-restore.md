@@ -16,9 +16,10 @@ The Backup and Restore feature of the Universal Profiles Browser Extension allow
 
 Other safe options to restore your Universal Profile:
 
-- Adding an email or 2FA recovery feature via my.universalprofile.cloud
-- Setting another wallet as a recovery controller, known as third-party wallet recovery
-- Saving the main controller private key from the Browser Extension settings ([**Advanced Feature**](../guides/create-backup.md))
+- Setting another wallet as a recovery controller, known as [third-party wallet recovery](../../universalprofilecloud/Recovery/set-wallet-recovery.md)
+- Saving the main controller private key from the Browser Extension settings ([**Advanced Feature**](./create-backup.md))
+
+See [Recovery Methods](./create-backup.md) for all options. Email-based (2FA) recovery has been [discontinued](./create-backup.md#legacy-2fa-recovery).
 
 :::
 

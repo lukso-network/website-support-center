@@ -6,6 +6,12 @@ description: 'LUKSO Support: How to check 2FA Recovery'
 
 # Check 2FA Recovery
 
+:::danger Service Discontinued
+
+Email-based (2FA) recovery has been switched off and can no longer be used to recover a profile. Back up your profiles with [Backup and Restore](./backup-and-restore.md) instead. If you lost access, see [Email-based (2FA) Recovery: Discontinued](./create-backup.md#legacy-2fa-recovery).
+
+:::
+
 If you ever want to recover your profile, a new controller will be added to this Universal Profile from a new extension setup. You must verify multiple steps to check if this new controller can be added to your Universal Profile by the recovery service:
 
 # Verify the recovery controller in your extension
