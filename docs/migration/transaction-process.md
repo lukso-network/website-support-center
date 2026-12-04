@@ -16,7 +16,7 @@ The token migration usually takes about 10-15min for the transaction to be final
 
 ## How can I make sure that the migration was successful?
 
-You can check your LYX balance using the [LUKSO Mainnet Block Explorer](https://explorer.execution.testnet.lukso.network/), searching for your address.
+You can check your LYX balance using the [LUKSO Mainnet Block Explorer](https://explorer.lukso.network/), searching for your address.
 
 ## I cannot see the LYX in my wallet after the migration
 

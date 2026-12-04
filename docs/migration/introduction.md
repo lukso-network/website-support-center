@@ -6,6 +6,12 @@ description: Support for LUKSO LYXe Migration
 
 # Support for LYXe Migration
 
+:::info The LYXe migration has ended
+
+The official [Migration Bridge](https://migrate.lukso.network/) closed on May 23, 2025, and the window for manual migrations ended on May 23, 2026. LYXe can no longer be migrated to LYX. The answers below are kept for reference. See the [deadline announcement](https://medium.com/lukso/lyxe-to-lyx-migration-deadline-update-from-4-years-to-2-years-f58cb915f5e8) for details.
+
+:::
+
 ## How can I migrate LYXe to LYX?
 
 You can migrate LYXe to LYX using the official [Migration Bridge](https://migrate.lukso.network/). Please check the `lukso.network` domain in order to guarantee that you are on the official app, before connecting your wallet.
@@ -41,9 +47,9 @@ After the migration is successful, you can enable other wallets again.
 
 The LYX will be sent to the same blockchain address (account/wallet) used during the migration. Within supported exchanges, the accounts will automatically be updated from LYXe to LYX if they have not been manually transferred to external wallets.
 
-## How long will the LYXe migration be open for?
+## How long was the LYXe migration open for?
 
-The migration process started on the 4th of July, 2023. As stated in the [Migration Article](https://medium.com/lukso/the-lyxe-migration-process-374053e5ddf5) the bridge is planned to stay open up to 4 years until July 2027, allowing anyone to migrate. The Foundation for the New Creative Economies can pause the migration bridge. Please refer to the official announcements from the [LUKSO Twitter Account](https://twitter.com/lukso_io).
+The migration process started on the 4th of July, 2023. The [original plan](https://medium.com/lukso/the-lyxe-migration-process-374053e5ddf5) was to keep the bridge open for up to 4 years. In January 2025 the deadline was [shortened to 2 years](https://medium.com/lukso/lyxe-to-lyx-migration-deadline-update-from-4-years-to-2-years-f58cb915f5e8), and the bridge closed on May 23, 2025, the 2 year anniversary of LUKSO Mainnet. Manual migrations for larger holders could be considered for up to one year after that, until May 23, 2026. The migration has now ended.
 
 ## Will LYXe be deprecated when migration closes?
 
